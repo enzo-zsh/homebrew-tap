@@ -8,7 +8,7 @@ cask "osc-dl-mac" do
     homepage "https://github.com/enzo-zsh/osc-dl-mac"
   
     auto_updates true
-    depends_on macos: ">= :catalina"
+    depends_on macos: ">= :sonoma"
   
     app "OSC-DL for Mac.app"
   
